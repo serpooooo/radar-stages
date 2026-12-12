@@ -1,0 +1,50 @@
+# Ton profil, utilisé pour vérifier l'éligibilité.
+# Rien de sensible ici : pas de moyenne, pas de numéro, pas d'adresse.
+
+nationalites: [CH, FR]
+droit_travail_uk: false        # pas de droit de travail permanent au Royaume-Uni
+droit_travail: [CH, EU]        # Suisse + Union européenne : OK sans visa
+
+diplome_bachelor: 2029-01      # fin prévue du bachelor (AAAA-MM)
+annees_diplome_possibles: [2028, 2029]   # juin 2028, ou janvier 2029 avec un semestre de plus
+
+langues:
+  francais: natif
+  anglais: courant
+  allemand: ecrit_seulement    # oral limité -> alerte si allemand oral exigé
+
+# Périodes où tu n'es PAS disponible (examens, échange...)
+indisponible:
+  - {du: 2027-06-21, au: 2027-07-02, raison: "Examens HSG (dates exactes à confirmer)"}
+  - {du: 2027-08-29, au: 2027-12-18, raison: "Échange (ESADE / IE)"}
+  - {du: 2028-01-05, au: 2028-01-31, raison: "Examens HSG janvier"}
+
+# Mots-clés : une offre est gardée si le TITRE contient un mot de "inclure"
+# et aucun mot de "exclure".
+inclure:
+  - intern
+  - internship
+  - summer
+  - off-cycle
+  - off cycle
+  - graduate
+  - trainee
+  - placement
+  - stage
+  - stagiaire
+  - praktik
+  - working student
+  - analyst program
+
+exclure:
+  - software engineer
+  - developer
+  - devops
+  - phd
+  - postdoc
+  - manufacturing
+  - plant
+  - elevator
+  - food science
+
+pays_cibles: [Switzerland, Suisse, Schweiz, United Kingdom, UK, England, London, France, Paris, Geneva, Genève, Zurich, Lugano, Baar, Zug]

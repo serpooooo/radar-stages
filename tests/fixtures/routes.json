@@ -1,0 +1,10 @@
+{
+ "https://boards-api.greenhouse.io/v1/boards/engelhart/": "gh_engelhart.json",
+ "https://boards-api.greenhouse.io/v1/boards/bluecrestcapitalmanagement/": "gh_bluecrest.json",
+ "https://api.smartrecruiters.com/v1/companies/LouisDreyfusCompany/postings/744000": "sr_ldc_744000.json",
+ "https://api.smartrecruiters.com/v1/companies/LouisDreyfusCompany/postings/744001": "sr_ldc_744001.json",
+ "https://api.smartrecruiters.com/v1/companies/LouisDreyfusCompany/postings?": "sr_ldc.json",
+ "https://gunvorgroup.com": "page.html",
+ "https://www.trafigura.com": "page.html",
+ "https://zeuscapital.co.uk": "page.html"
+}

@@ -1,0 +1,61 @@
+# Entreprises surveillées.
+# Types possibles :
+#   greenhouse      -> id = le nom dans job-boards.greenhouse.io/<id>
+#   lever           -> id = le nom dans jobs.lever.co/<id>
+#   smartrecruiters -> id = le nom dans jobs.smartrecruiters.com/<id>
+#   workday         -> url = l'adresse du portail, ex. https://xxx.wd3.myworkdayjobs.com/External
+#   page            -> url = une page carrière à surveiller (alerte si elle change)
+#
+# Pour ajouter une entreprise : clique sur "Apply" dans une de ses annonces,
+# regarde l'adresse du site de candidature, et ajoute une ligne ici.
+# Les lignes marquées "A VERIFIER" n'ont pas pu être testées : si elles plantent,
+# le radar le signale sur la page sans s'arrêter.
+
+companies:
+  # --- Négoce de matières premières ---
+  - name: Louis Dreyfus Company
+    type: smartrecruiters
+    id: LouisDreyfusCompany
+    sector: commodities
+
+  - name: Engelhart
+    type: greenhouse
+    id: engelhart
+    sector: commodities
+
+  - name: Gunvor (page stages)
+    type: page
+    url: https://gunvorgroup.com/careers/  # A VERIFIER
+    sector: commodities
+
+  - name: Trafigura (early careers)
+    type: page
+    url: https://www.trafigura.com/careers/  # A VERIFIER
+    sector: commodities
+
+  - name: Mercuria (carrières)
+    type: page
+    url: https://mercuria.com/careers/  # A VERIFIER
+    sector: commodities
+
+  # Exemple Workday (A VERIFIER : remplace l'adresse par celle du portail réel)
+  # - name: Trafigura
+  #   type: workday
+  #   url: https://trafigura.wd3.myworkdayjobs.com/TrafiguraCareerSite
+  #   sector: commodities
+
+  # --- Fonds / banques ---
+  - name: BlueCrest
+    type: greenhouse
+    id: bluecrestcapitalmanagement
+    sector: finance
+
+  - name: Zeus Capital (stage 2027)
+    type: page
+    url: https://zeuscapital.co.uk/careers/  # A VERIFIER
+    sector: finance
+
+  - name: Pictet (stages)
+    type: page
+    url: https://www.pictet.com/ch/en/careers  # A VERIFIER
+    sector: finance
