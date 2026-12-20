@@ -82,7 +82,7 @@
    "source": "page",
    "sector": "commodities",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "country": "?",
    "verdict": "a_verifier",
@@ -105,7 +105,7 @@
    "source": "page",
    "sector": "finance",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "country": "?",
    "verdict": "a_verifier",
@@ -128,7 +128,7 @@
    "source": "page",
    "sector": "finance",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "country": "?",
    "verdict": "a_verifier",
@@ -151,7 +151,7 @@
    "source": "page",
    "sector": "commodities",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "active": true,
    "country": "?",
    "verdict": "a_verifier",
@@ -167,5 +167,5 @@
   "Mercuria (carrières): SSLError — HTTPSConnectionPool(host='mercuria.com', port=443): Max retries exceeded with url: /careers/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_",
   "BlueCrest: HTTPError — 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/bluecrestcapitalmanagement/jobs?content=true"
  ],
- "last_run": "2026-12-19 10:44"
+ "last_run": "2026-12-20 10:47"
 }
